@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  background: white;
+  color: black;
+}
+
+main {
+  max-width: 650px;
+  padding: 24px;
+}
