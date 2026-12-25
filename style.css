@@ -16,3 +16,38 @@ main {
   padding: 24px;
   text-align: center;
 }
+
+body {
+  line-height: 1.6;
+}
+
+main {
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+
+h1 {
+  margin: 0 0 8px;
+}
+
+h2 {
+  margin: 56px 0 16px;
+}
+
+h3 {
+  margin: 28px 0 6px;
+}
+
+p {
+  margin: 6px 0;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+}
+
+li {
+  margin: 4px 0;
+}
